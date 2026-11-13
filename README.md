@@ -25,4 +25,4 @@ Derleme adımı yok. `index.html` dosyasını tarayıcıda açmak yeterli.
 
 ## Geliştiren
 
-Mert Yüksek: tasarım ve geliştirme.
+Mert Melih Yüksek: tasarım ve geliştirme.
